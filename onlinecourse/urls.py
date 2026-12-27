@@ -9,7 +9,8 @@ urlpatterns = [
     # view refers to the view function
     # name the URL
     path('<int:course_id>/submit/', views.submit, name="submit"),
-    path('course/<int:course_id>/submission/<int:submission_id>/result/', views.show_exam_result, name="exam_result"),
+    path('course/<int:course_id>/submission/<int:submission_id>/result/', views.show_exam_result, name='show_exam_result'),
+/', views.show_exam_result, name="exam_result"),
 
     path(route='', view=views.CourseListView.as_view(), name='index'),
     path('registration/', views.registration_request, name='registration'),
